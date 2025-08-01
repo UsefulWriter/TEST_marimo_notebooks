@@ -1,0 +1,524 @@
+{
+  "buttons": {
+    "primary_action": {
+      "kind": "success",
+      "initial_value": 0,
+      "mobile_optimized": true,
+      "accessible": true,
+      "css_classes": ["btn-primary", "mobile-friendly"],
+      "required_keys": ["label"],
+      "min_touch_target": 44,
+      "tooltip": null,
+      "disabled": false,
+      "aria_label": null,
+      "keyboard_accessible": true
+    },
+    "secondary_action": {
+      "kind": "neutral",
+      "initial_value": 0,
+      "mobile_optimized": true,
+      "accessible": true,
+      "css_classes": ["btn-secondary", "mobile-friendly"],
+      "required_keys": ["label"],
+      "min_touch_target": 44,
+      "tooltip": null,
+      "disabled": false
+    },
+    "warning_action": {
+      "kind": "warn",
+      "initial_value": 0,
+      "mobile_optimized": true,
+      "accessible": true,
+      "css_classes": ["btn-warning", "mobile-friendly"],
+      "required_keys": ["label"],
+      "min_touch_target": 44,
+      "tooltip": "This action requires confirmation",
+      "disabled": false
+    },
+    "danger_action": {
+      "kind": "danger",
+      "initial_value": 0,
+      "mobile_optimized": true,
+      "accessible": true,
+      "css_classes": ["btn-danger", "mobile-friendly"],
+      "required_keys": ["label"],
+      "min_touch_target": 44,
+      "tooltip": "This action cannot be undone",
+      "disabled": false
+    },
+    "test_button": {
+      "kind": "success",
+      "initial_value": 0,
+      "mobile_optimized": true,
+      "accessible": true,
+      "label": "Test Pattern",
+      "tooltip": "Test button using safe Marimo patterns",
+      "aria_label": "Test button for pattern validation"
+    }
+  },
+  "dropdowns": {
+    "dataset_selector": {
+      "options": ["iris", "tips", "stocks", "gapminder"],
+      "value": "iris",
+      "label": "Select Dataset",
+      "mobile_optimized": true,
+      "accessible": true,
+      "required_keys": ["options"],
+      "aria_label": "Dataset selection dropdown"
+    },
+    "chart_type": {
+      "options": {
+        "scatter": "🔵 Scatter Plot",
+        "bar": "📊 Bar Chart",
+        "line": "📈 Line Chart",
+        "histogram": "📋 Histogram",
+        "box": "📦 Box Plot"
+      },
+      "value": "scatter",
+      "label": "Chart Type",
+      "mobile_optimized": true,
+      "accessible": true,
+      "required_keys": ["options"],
+      "aria_label": "Chart type selection"
+    },
+    "experience_level": {
+      "options": {
+        "Beginner": "🌱 Beginner",
+        "Intermediate": "🌿 Intermediate", 
+        "Advanced": "🌳 Advanced",
+        "Expert": "🚀 Expert"
+      },
+      "value": "Beginner",
+      "label": "Experience Level",
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "User experience level selection"
+    },
+    "module_selector": {
+      "options": {
+        "module_01_foundations": "Module 1: Foundations",
+        "module_02_workflows": "Module 2: Core Workflows",
+        "module_03_advanced": "Module 3: Advanced Applications"
+      },
+      "value": "module_01_foundations",
+      "label": "Select Module",
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Learning module selection"
+    }
+  },
+  "forms": {
+    "user_profile": {
+      "template": "**User Profile**\\n\\nName: {name}\\n\\nEmail: {email}\\n\\nExperience Level: {experience}\\n\\n{newsletter}\\n\\nLearning Goals: {goals}",
+      "show_clear_button": true,
+      "bordered": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "required_keys": ["template", "fields"],
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Full Name",
+          "placeholder": "Enter your full name",
+          "required": true,
+          "aria_label": "Full name input field"
+        },
+        "email": {
+          "type": "text",
+          "label": "Email Address",
+          "placeholder": "your.email@example.com",
+          "validation": "email",
+          "required": true,
+          "aria_label": "Email address input field"
+        },
+        "experience": {
+          "type": "dropdown",
+          "label": "Experience Level",
+          "options": ["Beginner", "Intermediate", "Advanced", "Expert"],
+          "value": "Beginner",
+          "aria_label": "Experience level selection"
+        },
+        "newsletter": {
+          "type": "checkbox",
+          "label": "Subscribe to newsletter for updates",
+          "value": false,
+          "aria_label": "Newsletter subscription checkbox"
+        },
+        "goals": {
+          "type": "textarea",
+          "label": "Learning Goals",
+          "placeholder": "What do you hope to accomplish with Claude Code?",
+          "rows": 3,
+          "aria_label": "Learning goals text area"
+        }
+      }
+    },
+    "feedback_form": {
+      "template": "**Feedback Form**\\n\\nModule: {module}\\n\\nRating: {rating}\\n\\nComments: {comments}\\n\\n{recommend}",
+      "show_clear_button": true,
+      "bordered": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "fields": {
+        "module": {
+          "type": "dropdown",
+          "label": "Module",
+          "options": ["Module 1: Foundations", "Module 2: Workflows", "Module 3: Advanced"],
+          "aria_label": "Module selection for feedback"
+        },
+        "rating": {
+          "type": "dropdown",
+          "label": "Rating",
+          "options": {
+            "5": "⭐⭐⭐⭐⭐ Excellent",
+            "4": "⭐⭐⭐⭐ Good",
+            "3": "⭐⭐⭐ Average",
+            "2": "⭐⭐ Poor",
+            "1": "⭐ Very Poor"
+          },
+          "value": "5",
+          "aria_label": "Rating selection"
+        },
+        "comments": {
+          "type": "textarea",
+          "label": "Comments",
+          "placeholder": "Share your thoughts about this module...",
+          "rows": 4,
+          "aria_label": "Feedback comments text area"
+        },
+        "recommend": {
+          "type": "checkbox",
+          "label": "I would recommend this module to others",
+          "value": true,
+          "aria_label": "Recommendation checkbox"
+        }
+      }
+    },
+    "simple_contact": {
+      "template": "**Contact Form**\\n\\nName: {name}\\n\\nMessage: {message}",
+      "show_clear_button": true,
+      "bordered": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "fields": {
+        "name": {
+          "type": "text",
+          "label": "Name",
+          "placeholder": "Your name",
+          "required": true
+        },
+        "message": {
+          "type": "textarea",
+          "label": "Message",
+          "placeholder": "Your message here...",
+          "rows": 3,
+          "required": true
+        }
+      }
+    }
+  },
+  "sliders": {
+    "value_adjuster": {
+      "start": 0,
+      "stop": 100,
+      "value": 50,
+      "label": "Adjust Value",
+      "show_value": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "required_keys": ["start", "stop"],
+      "min_touch_target": 44,
+      "aria_label": "Value adjustment slider"
+    },
+    "opacity_control": {
+      "start": 0.0,
+      "stop": 1.0,
+      "value": 0.8,
+      "label": "Opacity",
+      "show_value": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Opacity control slider"
+    },
+    "sample_size": {
+      "start": 10,
+      "stop": 1000,
+      "value": 100,
+      "label": "Sample Size",
+      "show_value": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Sample size adjustment slider"
+    },
+    "difficulty_level": {
+      "start": 1,
+      "stop": 5,
+      "value": 3,
+      "label": "Difficulty Level",
+      "show_value": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Difficulty level slider"
+    }
+  },
+  "text_inputs": {
+    "user_name": {
+      "type": "text",
+      "placeholder": "Enter your name",
+      "label": "Name",
+      "value": "",
+      "mobile_optimized": true,
+      "accessible": true,
+      "min_length": 1,
+      "max_length": 50,
+      "aria_label": "Name input field"
+    },
+    "email_input": {
+      "type": "text",
+      "placeholder": "your.email@example.com",
+      "label": "Email Address",
+      "value": "",
+      "mobile_optimized": true,
+      "accessible": true,
+      "validation": "email",
+      "aria_label": "Email address input field"
+    },
+    "search_query": {
+      "type": "text",
+      "placeholder": "Search...",
+      "label": "Search",
+      "value": "",
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Search input field"
+    },
+    "code_input": {
+      "type": "textarea",
+      "placeholder": "Enter your code here...",
+      "label": "Code",
+      "rows": 5,
+      "mobile_optimized": true,
+      "accessible": true,
+      "font_family": "monospace",
+      "aria_label": "Code input text area"
+    }
+  },
+  "checkboxes": {
+    "agreement": {
+      "label": "I agree to the terms and conditions",
+      "value": false,
+      "mobile_optimized": true,
+      "accessible": true,
+      "min_touch_target": 44,
+      "aria_label": "Terms and conditions agreement checkbox"
+    },
+    "newsletter_signup": {
+      "label": "Subscribe to newsletter",
+      "value": false,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Newsletter subscription checkbox"
+    },
+    "show_advanced": {
+      "label": "Show advanced options",
+      "value": false,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Show advanced options checkbox"
+    },
+    "enable_notifications": {
+      "label": "Enable notifications",
+      "value": true,
+      "mobile_optimized": true,
+      "accessible": true,
+      "aria_label": "Enable notifications checkbox"
+    }
+  },
+  "layouts": {
+    "mobile_stack": {
+      "type": "vertical",
+      "gap": 2,
+      "mobile_optimized": true,
+      "accessible": true,
+      "responsive": true
+    },
+    "desktop_horizontal": {
+      "type": "horizontal",
+      "gap": 3,
+      "justify": "start",
+      "wrap": true,
+      "mobile_fallback": "vertical",
+      "accessible": true
+    },
+    "grid_2_column": {
+      "type": "grid",
+      "columns": 2,
+      "gap": 3,
+      "mobile_columns": 1,
+      "accessible": true
+    },
+    "grid_3_column": {
+      "type": "grid",
+      "columns": 3,
+      "gap": 3,
+      "mobile_columns": 1,
+      "accessible": true
+    },
+    "dashboard_layout": {
+      "type": "grid",
+      "columns": 4,
+      "gap": 2,
+      "mobile_columns": 1,
+      "tablet_columns": 2,
+      "accessible": true,
+      "responsive": true
+    }
+  },
+  "themes": {
+    "default": {
+      "primary_color": "#007bff",
+      "secondary_color": "#6c757d",
+      "success_color": "#28a745",
+      "warning_color": "#ffc107",
+      "danger_color": "#dc3545",
+      "background_color": "#ffffff",
+      "text_color": "#333333",
+      "border_radius": "4px",
+      "font_family": "system-ui, -apple-system, sans-serif",
+      "mobile_font_size": "16px",
+      "desktop_font_size": "14px"
+    },
+    "dark": {
+      "primary_color": "#0d6efd",
+      "secondary_color": "#6c757d",
+      "success_color": "#198754",
+      "warning_color": "#ffc107",
+      "danger_color": "#dc3545",
+      "background_color": "#212529",
+      "text_color": "#ffffff",
+      "border_radius": "4px",
+      "font_family": "system-ui, -apple-system, sans-serif",
+      "mobile_font_size": "16px",
+      "desktop_font_size": "14px"
+    },
+    "high_contrast": {
+      "primary_color": "#0000ff",
+      "secondary_color": "#808080",
+      "success_color": "#008000",
+      "warning_color": "#ffff00",
+      "danger_color": "#ff0000",
+      "background_color": "#ffffff",
+      "text_color": "#000000",
+      "border_radius": "2px",
+      "font_family": "system-ui, -apple-system, sans-serif",
+      "mobile_font_size": "18px",
+      "desktop_font_size": "16px",
+      "high_contrast": true
+    }
+  },
+  "accessibility": {
+    "wcag_compliance": "AA",
+    "min_color_contrast": 4.5,
+    "min_touch_target": 44,
+    "keyboard_navigation": true,
+    "screen_reader_support": true,
+    "focus_indicators": true,
+    "skip_links": true,
+    "alt_text_required": true,
+    "heading_hierarchy": true,
+    "semantic_markup": true
+  },
+  "mobile_optimization": {
+    "responsive_breakpoints": {
+      "mobile": 480,
+      "tablet": 768,
+      "desktop": 1024
+    },
+    "touch_targets": {
+      "minimum_size": 44,
+      "recommended_size": 48,
+      "spacing": 8
+    },
+    "typography": {
+      "base_font_size": 16,
+      "line_height": 1.5,
+      "max_line_length": 60
+    },
+    "layout": {
+      "stack_on_mobile": true,
+      "reduce_gaps": true,
+      "optimize_images": true,
+      "compress_content": false
+    }
+  },
+  "error_handling": {
+    "validation_messages": {
+      "required_field": "This field is required",
+      "invalid_email": "Please enter a valid email address",
+      "min_length": "Input is too short",
+      "max_length": "Input is too long",
+      "invalid_number": "Please enter a valid number",
+      "out_of_range": "Value is out of allowed range"
+    },
+    "fallback_patterns": {
+      "button_creation_failed": "Create simple text button",
+      "form_creation_failed": "Use basic input fields",
+      "layout_failed": "Fall back to vertical stack",
+      "widget_error": "Display error message"
+    },
+    "recovery_strategies": {
+      "cache_clear": true,
+      "pattern_correction": true,
+      "graceful_degradation": true,
+      "user_notification": true
+    }
+  },
+  "testing": {
+    "test_configurations": {
+      "button_test": {
+        "widget_type": "button",
+        "config_name": "test_button",
+        "expected_behavior": "Increment on click",
+        "validation_checks": ["value_initialization", "click_handler", "accessibility"]
+      },
+      "form_test": {
+        "widget_type": "form",
+        "config_name": "simple_contact",
+        "expected_behavior": "Collect and validate input",
+        "validation_checks": ["batch_pattern", "field_validation", "submission"]
+      },
+      "layout_test": {
+        "widget_type": "layout",
+        "config_name": "mobile_stack",
+        "expected_behavior": "Responsive stacking",
+        "validation_checks": ["mobile_optimization", "accessibility", "fallback"]
+      }
+    },
+    "performance_targets": {
+      "widget_creation_time_ms": 100,
+      "layout_render_time_ms": 200,
+      "form_validation_time_ms": 50,
+      "error_recovery_time_ms": 500
+    }
+  },
+  "documentation": {
+    "widget_examples": {
+      "button": "MarimoPatterns.safe_button_pattern('Click Me', kind='success')",
+      "dropdown": "MarimoPatterns.safe_dropdown_pattern(['option1', 'option2'], label='Choose')",
+      "form": "MarimoPatterns.safe_form_pattern(template, field_configs)",
+      "slider": "MarimoPatterns.safe_slider_pattern(0, 100, 50, 'Adjust')"
+    },
+    "common_patterns": {
+      "user_input": "Use forms with batch pattern for user data collection",
+      "feedback": "Use buttons with proper value initialization for interactions",
+      "navigation": "Use dropdowns for option selection with clear labels",
+      "data_adjustment": "Use sliders for numeric value adjustment with live feedback"
+    },
+    "troubleshooting": {
+      "variable_errors": "Check return order in source cells",
+      "ui_errors": "Ensure proper widget initialization patterns",
+      "form_errors": "Use batch pattern, never dictionary syntax",
+      "cache_errors": "Clear cache and restart Marimo server"
+    }
+  }
+}

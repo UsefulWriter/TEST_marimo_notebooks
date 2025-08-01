@@ -1,0 +1,61 @@
+{
+  "marimo_cache_errors": {
+    "patterns": [
+      "'dict' object has no attribute '_clone'",
+      "invalid server token",
+      "cache conflict",
+      "stale cache",
+      "session expired"
+    ],
+    "category": "cache_issue",
+    "auto_recovery": true,
+    "recovery_method": "clear_cache",
+    "user_message": "Cache conflict detected. Automatically clearing cache and restarting session."
+  },
+  "variable_dependency_errors": {
+    "patterns": [
+      "NameError: name '.*' is not defined",
+      "variable.*not defined",
+      "undefined variable",
+      "variable dependency"
+    ],
+    "category": "variable_dependency",
+    "auto_recovery": false,
+    "recovery_method": "guide_user",
+    "user_message": "Variable dependency issue detected. Check variable return order in your cells."
+  },
+  "marimo_ui_errors": {
+    "patterns": [
+      "'>' not supported between instances of 'NoneType' and 'int'",
+      "button.value is None",
+      "widget value is None"
+    ],
+    "category": "ui_initialization",
+    "auto_recovery": true,
+    "recovery_method": "fix_ui_patterns",
+    "user_message": "UI widget initialization issue. Applying safe initialization patterns."
+  },
+  "form_pattern_errors": {
+    "patterns": [
+      "form.*dictionary.*not supported",
+      "_clone.*error",
+      "batch pattern required"
+    ],
+    "category": "form_pattern",
+    "auto_recovery": false,
+    "recovery_method": "guide_form_fix",
+    "user_message": "Form pattern error. Use batch pattern instead of dictionary syntax."
+  },
+  "file_operation_errors": {
+    "patterns": [
+      "FileNotFoundError",
+      "PermissionError",
+      "JSONDecodeError",
+      "file.*not found"
+    ],
+    "category": "file_operation",
+    "auto_recovery": true,
+    "recovery_method": "fix_file_issues",
+    "user_message": "File operation issue. Attempting to resolve automatically."
+  }
+}

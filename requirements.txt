@@ -1,0 +1,18 @@
+# Core dependencies for Claude Code Learning Series
+marimo>=0.10.6
+pydantic>=2.0.0
+email-validator>=2.0.0
+
+# Testing dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Development dependencies
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0
+
+# Optional dependencies for enhanced functionality
+requests>=2.31.0  # For web-based features if needed
+psutil>=5.9.0     # For system monitoring in cache manager
